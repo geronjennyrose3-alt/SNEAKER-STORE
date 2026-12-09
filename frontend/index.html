@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f2">
+  <meta name="description" content="Find your next favorite pair at SneakerHub. Shop iconic sneakers and check out securely.">
+  <title>SneakerHub — Step Into Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="SneakerHub home"><span class="mark">S</span> SNEAKER<span>HUB</span></a>
+    <nav aria-label="Main navigation"><a href="#collection">Shop</a><a href="#story">Our story</a></nav>
+    <a class="header-cart" href="#cart" aria-label="Go to shopping bag">Bag <span id="cart-count">0</span><span class="bag-icon" aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> THE EVERYDAY ICONS, REIMAGINED</p>
+        <h1>Step into<br><em>your</em> style.</h1>
+        <p class="hero-description">Good shoes take you good places. Find the pair that feels like you.</p>
+        <a class="button button-dark" href="#collection">Shop the collection <span>↘</span></a>
+        <div class="hero-note"><span class="stars">★★★★★</span><span>Loved by sneaker people everywhere</span></div>
+      </div>
+      <div class="hero-art" role="img" aria-label="Featured red sneaker on a warm studio background">
+        <div class="art-circle"></div>
+        <div class="hero-tag">FRESH<br>FINDS <span>✳</span></div>
+        <div class="hero-caption"><span>01 / 04</span><span>THE ROTATION STARTS HERE</span></div>
+      </div>
+    </section>
+
+    <section class="collection section-wrap" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow">CURATED FOR YOUR ROTATION</p><h2>The good stuff<span>.</span></h2></div>
+        <p class="section-subtitle">Four classics. Endless ways to wear them.</p>
+      </div>
+      <div id="product-grid" class="product-grid" aria-live="polite"><div class="loading">Finding your next favorite pair…</div></div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-icon">✳</div>
+      <p class="eyebrow">LESS SCROLLING, MORE SOLE-SEARCHING</p>
+      <h2>Everyday pairs.<br><em>Extraordinary</em> energy.</h2>
+      <p>We believe the right sneakers can change your whole day. Start with a classic and make it your own.</p>
+      <a href="#collection" class="text-link">Find your pair <span>↗</span></a>
+    </section>
+
+    <section class="cart-section section-wrap" id="cart">
+      <div class="section-heading cart-heading"><div><p class="eyebrow">YOUR PICKS, YOUR RULES</p><h2>The bag<span>.</span></h2></div><span class="cart-count-label" id="cart-label">0 items</span></div>
+      <div class="cart-layout">
+        <div id="cart-items" class="cart-items"><p class="empty-cart">Your bag is looking a little light. Go find your next favorite pair.</p></div>
+        <aside class="order-card">
+          <h3>Order summary</h3>
+          <div class="summary-line"><span>Subtotal</span><strong id="summary-subtotal">₱0</strong></div>
+          <div class="summary-line discount-line"><span>Style Club discount</span><strong id="summary-discount">− ₱0</strong></div>
+          <p class="discount-hint">Spend over ₱10,000 and get 10% off.</p>
+          <div class="summary-total"><span>Total</span><strong id="summary-total">₱0</strong></div>
+          <button id="checkout-button" class="button button-red checkout-button" type="button" disabled>Checkout <span>↗</span></button>
+          <p class="secure-note">✳ Your order is calculated securely at checkout</p>
+          <div id="checkout-result" class="checkout-result" role="status" aria-live="polite"></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="wordmark" href="#home"><span class="mark">S</span> SNEAKER<span>HUB</span></a><p>Made for the love of the everyday icon.</p><span>© 2025 SneakerHub</span></footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "sneakerhub-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SneakerHub online store with COBOL-powered checkout calculations",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Air Force 1",
+    "brand": "NIKE",
+    "price": 4500,
+    "stock": 10,
+    "category": "Streetwear",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85",
+    "alt": "Red and white athletic sneaker"
+  },
+  {
+    "id": 2,
+    "name": "Adidas Superstar",
+    "brand": "ADIDAS",
+    "price": 4000,
+    "stock": 8,
+    "category": "Classics",
+    "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=900&q=85",
+    "alt": "Classic white low-top sneaker"
+  },
+  {
+    "id": 3,
+    "name": "Converse Chuck Taylor",
+    "brand": "CONVERSE",
+    "price": 3500,
+    "stock": 12,
+    "category": "Classics",
+    "image": "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=900&q=85",
+    "alt": "Canvas high-top sneaker"
+  },
+  {
+    "id": 4,
+    "name": "Puma Suede",
+    "brand": "PUMA",
+    "price": 3800,
+    "stock": 6,
+    "category": "Streetwear",
+    "image": "https://images.unsplash.com/photo-1608379743498-5c0c8b37ab2c?auto=format&fit=crop&w=900&q=85",
+    "alt": "Suede casual sneaker"
+  }
+]
